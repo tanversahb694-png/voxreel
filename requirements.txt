@@ -1,0 +1,5 @@
+streamlit>=1.30
+gTTS>=2.5
+moviepy==1.0.3
+pillow>=10.0
+numpy>=1.24
